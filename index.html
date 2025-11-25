@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Age Calculator</title>
+</head>
+<body>
+
+  <h1>Age Calculator</h1>
+
+  <!-- Inputs -->
+  <div>
+    <label>Day</label>
+    <input type="number" id="day" placeholder="DD">
+    <small id="dayError" style="color:red;"></small>
+  </div>
+
+  <div>
+    <label>Month</label>
+    <input type="number" id="month" placeholder="MM">
+    <small id="monthError" style="color:red;"></small>
+  </div>
+
+  <div>
+    <label>Year</label>
+    <input type="number" id="year" placeholder="YYYY">
+    <small id="yearError" style="color:red;"></small>
+  </div>
+
+  <!-- Button -->
+  <button id="calculate">Calculate Age</button>
+
+  <!-- Output -->
+  <h2>Result:</h2>
+  <p>Years: <span id="years">--</span></p>
+  <p>Months: <span id="months">--</span></p>
+  <p>Days: <span id="days">--</span></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
